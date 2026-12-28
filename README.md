@@ -4,6 +4,10 @@
 ## About the Project
 Student Grade Manager is a Java console-based application.
 It manages student details, marks, grades and student records.
+java
+student-grade-manager
+console-application
+java-project
 
 ## Features
 - Add multiple students
